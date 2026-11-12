@@ -16,13 +16,14 @@ Featured case: **[A vote becomes a login](https://i-xoxol.github.io/security-fie
 
 ## Selected projects
 
-### Self-hosted assistants and automation
+### Self-hosted tools and automation
 
 | Project | Focus |
 | --- | --- |
 | [Self-learning Mail Triage](https://github.com/i-xoxol/self-learning-mail-triage) | Outlook triage and unsent reply drafts, with local case retrieval and reviewed preference learning through MCP. |
 | [Outlook → Google Calendar Bridge](https://github.com/i-xoxol/outlook-google-calendar-bridge) | One-way calendar mirroring with preview-first changes, ownership tracking, and privacy-conscious defaults. |
 | [Phone Assistant](https://github.com/i-xoxol/phone-assistant) | A self-hosted phone assistant using Twilio, OpenAI, and the Model Context Protocol. |
+| [Little Pause](https://github.com/i-xoxol/little-pause) | A self-hosted journal with browser-side entry encryption, encrypted backups, and recovery-key support. Custom implementation; not independently audited. |
 
 ### Research and teaching
 
