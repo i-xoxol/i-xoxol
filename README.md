@@ -29,7 +29,7 @@ Featured case: **[A vote becomes a login](https://i-xoxol.github.io/security-fie
 
 | Project | Focus |
 | --- | --- |
-| [G.H.O.S.T. simulation code and data](https://github.com/i-xoxol/GHOST-paper-data) | Python simulations exploring metadata privacy, communication overhead, and token incentives. Companion to the [ICISSP 2026 paper](https://www.scitepress.org/PublishedPapers/2026/146101/). |
+| [G.H.O.S.T. simulation code and data](https://github.com/i-xoxol/GHOST-paper-data) | Python simulations exploring metadata privacy, communication overhead, and token incentives. Companion to the [ICISSP 2026 paper](https://www.scitepress.org/Papers/2026/146101/146101.pdf#page=1). |
 | [Authentication Module Lab](https://github.com/i-xoxol/AuthModuleLab) | Educational authentication examples in Python and Java, with a Flask API and browser interface. |
 | [CY410 authentication example](https://github.com/i-xoxol/TempCY410Auth) | A Python/Flask example covering password hashing, registration, and JWT authentication. |
 
