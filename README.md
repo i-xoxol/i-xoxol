@@ -44,7 +44,7 @@ These are supervised learning and play projects, not validated educational inter
 
 ### Portfolio and earlier projects
 
-[CV website](https://github.com/i-xoxol/cv-website) is a Next.js portfolio and monitoring dashboard.
+[CV website](https://github.com/i-xoxol/cv-website) is a bilingual (English and Ukrainian) Next.js academic portfolio featuring research, publications, teaching, and a printable CV. It also includes a hardware monitoring dashboard.
 
 Earlier Android projects include [StuffOrganizer](https://github.com/i-xoxol/StuffOrganizer) and [SteekezExchange](https://github.com/i-xoxol/SteekezExchange). Their repositories preserve the original implementations and tooling.
 
