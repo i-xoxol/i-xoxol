@@ -37,6 +37,7 @@ Featured case: **[A vote becomes a login](https://i-xoxol.github.io/security-fie
 
 | Project | Focus |
 | --- | --- |
+| [Brick Bot Lab](https://github.com/i-xoxol/brick-bot-lab) · [Play](https://i-xoxol.github.io/brick-bot-lab/) | A Three.js recreation of a handmade brick robot that folds into a jet, with touch controls, two branching stories, and offline narration. |
 | [Family Game Room](https://github.com/i-xoxol/family-game-room) | A curated collection of browser games for reading, counting, and play, with prepared narration and touch-oriented interfaces. |
 | [Робі / Robi Playroom](https://github.com/i-xoxol/robi-playroom) | A self-hosted Ukrainian-speaking robot prototype with prepared learning games, optional voice conversation, and parent controls. |
 
